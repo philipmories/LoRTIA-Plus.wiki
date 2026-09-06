@@ -1,8 +1,5 @@
 # LoRTIA Plus
 
-<p align="center">
-  <img src="LoRTIA.png" alt="LoRTIA" width="500">
-</p>
 
 **Chemistry-agnostic, feature-first long-read transcriptome annotation**
 
